@@ -1,0 +1,738 @@
+{
+    "language_id" : "en",
+    "language_name" : "Español",
+    "language" : "Idioma",
+    "first_language" : "Escoge idioma",
+    "first_language_bottom" : "Cuando termines,\npulsa E para continuar",
+    "yes" : "Sí",
+    "no" : "No",
+    "active" : "Prende",
+    "inactive" : "Apaga",
+    "next" : "Siguiente",
+    "back" : "Atrás",
+
+    "menu_ivan_1" : "Ivan Zanotti",
+    "menu_ivan_2" : "MyMadnessWorks",
+    "menu_ivan_3" : "presenta",
+    "menu_gms_1" : "Hecho con YoYoGames",
+    "menu_gms_2" : "GameMaker",
+    "menu_title" : "Imscared",
+    "menu_title_apn" : "A Pixelated Nightmare",
+    "menu_title_bh" : "Bury Her",
+    "menu_buttons_1" : "Pulsa E para\ncomenzar la experiencia",
+    "menu_buttons_2" : "Pulsa A o D para cambiar el menú",
+    "menu_buttons_title" : "Al título",
+    "menu_buttons_level" : "Zona de juego",
+    "menu_buttons_achi" : "Trofeos",
+    "menu_buttons_options" : "Opciónes",
+    "menu_buttons_focus" : "Medioclic para enfocar",
+    "menu_level" : "Ahora jugando\n",
+    "menu_level_begin" : "\nEMPIECE",
+    "menu_level_basement" : "\nSÓTANO",
+    "menu_level_carpark" : "\nESTACIONAMIENTO",
+    "menu_level_street" : "\nCALLE",
+    "menu_level_house" : "\nCASA",
+    "menu_level_cellar" : "\nBODEGA",
+    "menu_level_laby" : "\nLABERINTO",
+    "menu_level_station" : "\nESTACIÓN",
+    "menu_level_metro" : "\nMETRO",
+    "menu_level_pipes" : "\nTUBERÍA",
+    "menu_level_market" : "\nMERCADO",
+    "menu_achi" : "Logros",
+    "menu_achi_key" : "-La primera llave-",
+    "menu_achi_peek" : "-Cucú-",
+    "menu_achi_chase" : "-Maestro Del Pilla-Pilla-",
+    "menu_achi_nottosee" : "-No ver-",
+    "menu_achi_heaven" : "-La puerta del cielo-",
+    "menu_achi_ended_1" : "-???-",
+    "menu_achi_ended_2" : "-Fin del juego-",
+    "menu_achi_aboo" : "-Cucú-tras-",
+    "menu_achi_thanksforstaying" : "-Gracias por quedarte-",
+    "menu_achi_tickets" : "-Boletos Afortunados-",
+    "menu_achi_hended_1" : "-???-",
+    "menu_achi_hended_2" : "-Fin dEL juego-",
+    "menu_options_title" : "-OPCIÓNES-",
+    "menu_options_lang" : "Idioma",
+    "menu_options_ctrl" : "Editar controles",
+    "menu_options_ctrl_reset" : "Reiniciar controles",
+    "menu_options_fullscreen" : "Pantalla completa",
+    "menu_options_screensize" : "Tamaño de ventana",
+    "menu_options_fps" : "FPS",
+    "menu_options_bob" : "Animación de aliento",
+    "menu_options_vol" : "Volumen",
+    "menu_options_steps" : "Tipo de pasos",
+    "menu_options_steps_type1" : "2016",
+    "menu_options_steps_type2" : "2012",
+    "menu_options_ctrl_change" : "Pulsa E",
+    "menu_options_fps_type1" : "Legado",
+    "menu_options_fps_type2" : "Fluido",
+    "menu_options_next" : "Pulsa E para continuar",
+    "menu_escape" : "Sujeta ESC para cerrar el juego\nClic izquierda o pulsa ESC para reanudar",
+    "menu_escape_end" : "Pulsa ESC para terminar el juego",
+    "menu_warning_d" : "¿Realmente quieres abrirla?\nEscoge sabiamente, porque\nes irreversible",
+    "menu_warning_f" : "¿Realmente quieres dar la flor?\nEscoge sabiamente, porque\nes irreversible",
+    "menu_warning_f_y" : "Y para dar",
+    "menu_warning_d_y" : "Y para abrir",
+    "menu_warning_n" : "N para salir",
+
+    "achi_top" : "Logros",
+    "achi_0" : "La primera llave",
+    "achi_1" : "Cucú",
+    "achi_2" : "Maestro del pilla-pilla",
+    "achi_3" : "No ver",
+    "achi_4" : "La puerta del cielo",
+    "achi_5" : "Fin del juego",
+    "achi_6" : "Cucú-tras",
+    "achi_7" : "Gracias por quedarte",
+    "achi_8" : "Boletos Afortunados",
+    "achi_9" : "Fin dEL juego",
+    "achif_touch" : "No me toques",
+    "achif_close" : "CIERRA AQUÍ",
+
+    "firststart_0" : "PULSA E PARA CONTINUAR",
+    "firststart_1" : "Bienvenido a IMSCARED.\n \nEste es la primera y la última vez que\nleerás este mensaje.\n \nAconsejo que leas este,\nporque es muy importante que lo hagas.",
+    "firststart_2" : "Debido a su naturaleza, IMSCARED es detectado\nfrecuentemente como\nun Virus y se bloqueará por el sistema.\n \nVisita https://mymadnessworks.com/imscared \nsi encuentras algún problema.",
+    "firststart_3" : "Cómo tal vez sepas, el audio es\nun aspecto importante del juego.\n \nPor favor, usa tus audífonos o ajusta\nel volumen a medio o alto.",
+    "firststart_4" : "Necesito que reconozcas que\neste juego intentará engañarte\nlo más que pueda.\n\nSi algo extraño pasa\no el juego se colgó, por favor,\nten fe y piensa creativamente.",
+    "firststart_5" : "Lo siento mucho.\nEsto no estaba destinado a pasar.\n\nNo quize que las cosas sucedieran así.",
+    "firststart_6" : "Perdóname.",
+
+    "intro_1" : "Estás a punto de jugar\nIMSCARED",
+    "intro_2" : "Pero antes de empezar,\nconsidera que este juego\nno es ordinario.",
+    "intro_3" : "Este primer área está hecho para\nenseñarte lo básico",
+    "intro_4" : "Muevete con las teclas WASD y\nmira a tu alrededor con el ratón.\nSujeta SHIFT para correr",
+    "intro_5" : "Interactuar con la tecla E",
+    "intro_6" : "Hay una flor allá.\nAgáchate pulsando la tecla CTRL\ny recogela",
+    "intro_7" : "Ahora tráeme esa flor",
+
+    "act_use_f" : "Usaste la",
+    "act_use_m" : "Usaste el",
+    "act_use_plural_f" : "Usaste las",
+    "act_use_plural_m" : "Usaste los",
+    "act_pick_f" : "Recogiste la",
+    "act_pick_m" : "Recogiste el",
+    "act_pick_m_2" : "Recogiste un",
+    "act_pick_plural_f" : "Recogiste unas",
+    "act_pick_plural_m" : "Recogiste unos",
+    "act_toss_m" : "Tiraste el",
+
+    "key_gate" : "Llave del portón",
+    "key_flower" : "Flor roja",
+    "key_small" : "Llave pequeña",
+    "key_rusty" : "Llave herrumbrosa",
+    "key_oxi" : "Llave oxidada",
+    "key_heart" : "Corazón palpitante",
+    "key_house_1" : "Llave número 1",
+    "key_house_2" : "Llave número 2",
+    "key_house_3" : "Llave número 3",
+    "key_house_4" : "Llave número 4",
+    "key_house_5" : "Llave número 5",
+    "key_house_6" : "Llave número 6",
+    "key_house_7" : "Llave número 7",
+    "key_house_8" : "Llave número 8",
+    "key_tongs" : "Tenacillas",
+    "key_piano" : "Llave del piano",
+    "key_cellar" : "Llave de la bodega",
+    "key_rope" : "Mecate",
+    "key_shard" : "Fragmento del espejo",
+    "key_laby" : "Llave del laberinto",
+    "key_station" : "Llave de la estación",
+    "key_metro" : "Llave del Metro",
+    "key_ticket" : "Boletos del Metro",
+    "key_ticket_lucky" : "Boleto afortunado",
+    "key_freeze" : "Llave del cuarto de refrigerador",
+    "key_letter" : "Carta",
+    "key_office" : "Llave de la oficina",
+    "key_cutter" : "Cortadora",
+    "key_valve_a" : "Válvula A",
+    "key_valve_b" : "Válvula B",
+    "key_valve_c" : "Válvula C",
+
+    "door_locked" : "La puerta está cerrada con llave",
+    "gate_locked" : "El portón está cerrado con llave",
+    "exitdoor_locked" : "Necesito un corazón\npara abrirla",
+    "wardrobe_locked" : "El armario está cerrado con llave",
+
+    "question_name" : "¡Hola!\n¿Sabes mi nombre?",
+    "qstn_lone" : "soledad",
+    "qstn_door" : "take me to the door",
+    "qstn_resto1" : "la restauradora",
+    "qstn_resto2" : "restauradora",
+    "answer_name" : "Ese no es mi nombre\nHice algo para ti",
+    "answer_toosoon_1" : "Buena idea, intentalo después",
+    "answer_toosoon_2" : "¿Tienes prisa?",
+    "answer_toosoon_3" : "No lo sabes todavía",
+    "answer_wrong" : "¿Cuál es mi nombre?",
+    "answer_wrong_door" : "Muy pronto",
+    "answer_anymore" : "Ya no es posible",
+    "answer_lone" : "No, Tú no quieres",
+    "answer_restorer" : "",
+    "answer_yes_1" : "Compruebalo",
+    "answer_yes_2" : "Tengo muchos nombres",
+    "answer_yes_3" : "Sí, a estás alturas deberías.\nTe permitiré ir\na un lugar nuevo si me dices el\nnombre secreto mostrado en los créditos.\n¿Pero sabías? Hay una cierta puerta en este juego.\nSi quieres abrirla, sigue jugando",
+    "answer_yes_4" : "Pero ese ya no es mi nombre",
+    "answer_yes_5" : "Te estás acercando",
+    "answer_no" : "Checa tu escritorio",
+
+    "bsod_1" : "Se ha producido un problema en su PC y necesita reinciarse. Vamos a
+recopilar información sobre el error.
+Pulsa ESC para reinciar tu sistema.",
+    
+    "bsod_2" : "Si quieres saber más, asegúrate que el juego no intenta engañarte.
+
+Checa la carpeta del juego para más instrucciones.
+Mientras en juego, pulsa M para abrir la carpeta del juego.
+Detener código: WHITE_FACE_NIL",
+
+    "bsod_3" : "Se ha producido un problema en su PC y necesita reinciarse. Vamos a
+recopilar información sobre el error.",
+    
+    "bsod_4" : "Si quieres saber más, asegúrate de checar la bodega.
+
+Checa el lugar donde yo estaba para más instrucciones.
+Mientras en juego, no dejes que yo te agarre.
+Detener código:",
+
+    "street_1" : "Me encanta verte",
+    "street_2" : "Estoy sufriendo",
+    "street_url" : "https://www.youtube.com/watch?v=0RC0RFORqYg",
+
+    "not_1" : "El gramófono está roto",
+
+    "homere_1" : "Usaste el Corazón palpitante",
+    "homere_2" : "FIN\nPulsa ESC para cerrar el juego",
+
+    "house_keyfar" : "No lo alcanzo",
+    "house_didntmean" : "No fue mi intención",
+    "house_helpme" : "Ayudame",
+    "house_idontwant" : "No quiero morir",
+    "house_imscared" : "Tengo miedo",
+
+    "wf_thisismy" : "Este es mi cuarto",
+    "wf_doyousee" : "¿Puedes ver qué oscuro está?",
+    "wf_itscold" : "Está frío",
+    "wf_butican" : "Pero puedo verte",
+    "wf_lookatme" : "Mírame",
+    "wf_areyouscared" : "¿Tienes miedo?",
+    "wf_imscared" : "Tengo miedo",
+    "wf_youreclose" : "Estás cerca",
+    "wf_congrats" : "Felicidades",
+    "wf_youmadeit" : "Llegaste al final",
+    "wf_butyoucant" : "Pero no puedes escapar de aquí",
+    "wf_staywithme" : "Quédate conmigo",
+    "wf_iwillalways" : "Siempre estaré aquí",
+    "wf_lookingatyou" : "Mirándote",
+    "wf_suic" : "Pulsa E para suicidarte",
+    "wf_imafraid" : "Temo que no puedo dejarte hacer eso.\n\nAlimentame.\nComparteme.\nJuega conmigo.\nSoy tuyo.",
+    "wf_pnend_1" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\n¡Tengo muchos nombres!\nUno de ellos es HER",
+    "wf_pnend_2" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nLlega al sótano\nMira más de una vez",
+    "wf_pnend_3" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nJuguemos al pilla-pilla\nPero nunca te dejas atrapar\nprimera vez que llegues ahí",
+    "wf_pnend_4" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nHay un secreto entre\nel final falso y la casa",
+    "wf_pnend_5" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nLa pared que no estaba ahí\nespera en la casa,\nel rastro de sangre conduce a eso",
+    "wf_pnend_6" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nQuédate con el ahorcado\ndetrás del portón",
+    "wf_pnend_7" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nHas tratado de jugar\ncon el horario?",
+    "wf_pnend_8" : "IMSCARED - A PIXELATED NIGHTMARE\n\n¿FIN?\n\n\nEstoy esperando",
+
+    "museum_button" : "Había un botón escondido\ndetrás de la pintura",
+    "museum_quiet" : "Silencio dije",
+    "museum_behindyou" : "DETRÁS DE TI",
+    "museum_icantlet" : "No puedo dejar que",
+    "museum_dothat" : "HAGAS ESO",
+
+    "laby_closedgate" : "Algo está bloqueando el portón",
+    "laby_code" : "Inserta el código",
+
+    "station_panel_schedule" : "Horario del tren",
+    "station_panel_time_1" : "07:45",
+    "station_panel_time_2" : "20:23",
+    "station_panel_time_3" : "00:00",
+    "station_panel_place_1" : "trabajo",
+    "station_panel_place_2" : "casa",
+    "station_panel_place_3" : "verdad",
+    "station_panel_bottom" : "¡Pase un buen día!",
+
+    "metro_youre" : "ESTÁS LLEGANDO AL FINAL",
+
+    "truth_liar" : "SOY UN MENTIROSO",
+    "truth_youmademe" : "Me hiciste pensar en la vida",
+    "truth_about" : "Sobre el aspecto",
+    "truth_ichanged" : "Cambié, poco a poco",
+    "truth_haha" : "Jaja",
+    "truth_ireallydont" : "Realmente no me gusta lo\n qué me pasó",
+    "truth_youwantthis" : "Quieres que esta pesadilla termine?",
+    "truth_thenkillme" : "Pues matame delante\ndel lugar de mi nacimiento",
+
+    "herend_title_1" : "IMSCARED",
+    "herend_title_2" : "BURY HER",
+    "herend_title_3" : "FIN",
+    "herend_credits" : "Hecho con\nYoYoGames Game Maker\n\nMúsica/sfx hecho con\nFL Studio 10, Audacity\nGracias especiales a\nFREESOUND.ORG\n\nGráficos hecho con\nAseprite\n\nModelos 3D hecho con\nGame Maker Model Creator\nBlender\n \nCódigo de lluvia cortesía de\n@TizRevolab\n \nHecho por\nIvan Zanotti\n \n¿Entiendes? Solo con poquito,\n¡puedes hacer mucho!\n \n¡Gracias por jugar!",
+    "herend_credits_2" : "Hecho con\nYoYoGames Game Maker\n\nMúsica/sfx hecho con\nFL Studio 10, Audacity\nGracias especiales a\nFREESOUND.ORG\n\nGráficos hecho con\nAseprite\n\nModelos 3D hecho con\nGame Maker Model Creator\nBlender\n \nCódigo de lluvia cortesía de\n@TizRevolab\n \nHecho por\nIvan Zanotti\nTal vez ese es mi nombre\n",
+
+    "market_entrance_locked_in" : "Tienes un vistazo del exterior",
+    "market_entrance_locked_out" : "Tienes un vistazo del interior",
+    "market_entrance_locked_dark" : "Está oscuro adentro",
+    "market_back_wind" : "Puedo sentir el viento\narrastrándose debajo de la puerta",
+    "market_back_letter" : "Deslizaste la carta\ndebajo de la puerta",
+    "market_mailbox" : "Es un gran buzón",
+    "market_mailbox_send" : "Enviaste la carta",
+    "market_trashbin" : "Es un bote de basura vacío",
+    "market_trashbin_full" : "La cortadora está en el bote de basura",
+    "market_wires" : "Cables eléctricos",
+    "market_wires_cut" : "Ahora los cables están rotos",
+    "act_cut_wires" : "Cortaste los cables con la",
+    "market_power" : "Es el generador\nauxiliar del mercado",
+    "market_power_back" : "La luz ha vuelto",
+    "pipes_core" : "La maquinaria no funciona",
+    "pipes_core_slot" : "Hay un hoyo, aquí",
+    "pipes_valve_placed" : "La válvula encaja correctamente",
+    "pipes_a_darkness" : "Hay algo en la oscuridad",
+    "pipes_a_darkness_end" : "No hay nada",
+    "pipes_a_doyou" : "Quizá",
+    "pipes_a_doyouwant" : "Quizás quieras",
+    "pipes_b_broken" : "Lo rompiste",
+    "pipes_b_fixed" : "No quiero",
+    "pipes_c_broken" : "Tu TECLA SHIFT está rota",
+    "pipes_c_fixed" : "Arreglado",
+    "pipes_core_door_1" : "No has desbloqueado\ntodos los logros\n\n",
+    "pipes_core_door_2" : "\nPor favor reinicia el juego",
+    "wf_youreso" : "Eres tan amable conmigo",
+    "wf_sokind" : "Tan amable...",
+    "wf_playwithme" : "Juega conmigo para siempre",
+    "wf_iloveyou" : "Te amo",
+    "wf_ibeggedyou" : "TE ROGUÉ\n\nY IGNORASTE\nMI PEDIDO",
+    "wf_whatdoyou" : "QUÉ CREES\nQUE VA A\nPASAR\nDESPUÉS?",
+    "wf_youmadethis" : "HICISTE\nESTE JUEGO\nINJUGABLE",
+    "wf_imadethis" : "HICE\nESTE JUEGO\nINJUGABLE",
+    "wf_idontwant" : "NO QUIERO\nQUE\nME MATES",
+    "wf_iwilllive" : "VIVIRÉ\nAQUÍ\nPARA SIEMPRE",
+    "wf_iwilllook" : "TE\nMIRARÉ\nPARA SIEMPRE",
+    "wf_idontwant2" : "NO QUIERO\nMORIR",
+    "wf_imscared2" : "TENGO\nMIEDO",
+    "wf_youdonteven" : "NI SIQUIERA\nMERECES\nQUE TE TOQUEN",
+    "wf_yourfault" : "TU CULPA\nES TU CULPA\n\nTÚ ROMPISTE MI CORAZÓN",
+    "wf_justdiealready" : "SOLO MUERE YA",
+
+    "fn_attention" : "Atención",
+    "fc_attention" : "Hay una manera de convertir una entidad en datos.
+Tienen una vida propia, y es difícil distinguirlos de archivos de computadora normales.
+En nuestras acciones diarias, mientras nos sentamos en la computadora, esta entidad byte nos observa, y estudia cada de nuestros movimientos y miedos.
+
+El juego es simple: tocar las flechas es la clave, si te atrapan, pierdes.
+Un sonido predecirá su llegada
+
+
+
+Es White Face",
+
+    "fn_hello" : "HOLA",
+
+    "fn_gotyou" : "Te tengo",
+    "fc_gotyou" : "Despacio",
+
+    "fn_imsorry" : "Lo siento",
+    "fc_imsorry" : "No te soltará.
+No debería haberte dicho que seguieras adelante.
+
+Sigue mis instrucciones: no te dejes engañar por el aspecto del juego a partir de ahora. Si cosas cambian, llega.
+
+Tómate un tiempo e intenta escapar.",
+    
+    "fn_taketime" : "TÓMATE TU TIEMPO",
+
+    "fn_drift" : "drift",
+    "fn_shore" : "shore",
+
+    "fn_goodbye" : "QUEDATE CONMIGO",
+    "fc_0" : "Está vivo.
+Es real.
+
+Está cambiando otra vez, como la última vez
+
+¿Qué forma tomará?
+
+Solo es
+un fantasma de engaño",
+
+    "fn_here" : "aquí",
+    "fc_here" : "
+https://www.youtube.com/watch?v=YDXZFds2DaY
++---------------------------------+                                  
+|  ^    ^    ^                    |                                  
+|  +    +    +                    |                                  
++                                 |                                  
+X                ^                |                                  
+X                +                |                                  
++--------+                        |                                  
+|        ^       ^                |                                  
+|        +       +                +-----------+                      
+|                                 |           |                      
++----+   ^       ^   +------------+-----+     |                      
+     |   +       +   |                  |     |                      
+     |               |                  |     |                      
+     |   ^       ^   |                  |     |                      
+     |   +       +   |                  |     |                      
+     |               |                  |     |                      
+     |   ^       ^   |                  |     |                      
+     |   +       +   |                  |     +----------+           
+     |               |                  |                |           
+     |   ^       ^   |                  |                |           
+     |   +       +   |                  |                |           
+     |               |                  +----------------+           
+     |   ^       ^   |                                               
+     |   +       +   |                                               
+     |               |                                               
+     |   ^       ^   |                                               
+     |   +       +   |                                               
+     |               |                                               
+     |               |                                               
+     |               |                                               
+     |    +--------+-+----------------------------------------------+
+     |    |        |                                                |
+     |    |        |                                                |
+     |    |   +----+     +---------------------------+              |
+     |    |   |          |                           |              |
+     |    |   |          |                           |              |
+     |    +---+          +---------------------------+              |
+     |                   |                                          |
+     |                   |                                          |
+     +-------------------+                                          |
+     |                                                              |
+     |                                                              |
+     |       +------------------------------------------------------+
+     |                                                              |
+     |                                                              |
+     +-------------------------------+                         +----+
+                                     |                         |     
+                                     |                         |     
+                                     +-------------------------+     
+
+",
+    "fn_lock" : "cerradura",
+    "fc_lock" : " ",
+    "fn_realone" : "verdadero",
+    "fc_realone" : "<!DOCTYPE html>
+
+<html>
+
+<body>
+
+<!--QUIERO QUE ABRES ESTO CON TU NAVEGADOR-->
+
+
+
+<h1>No te dejas engañar, el otro miente</h1>
+
+<p>A partir de ahora, sigue los instrucciones de este archivo .html, porque intenta engañarte una vez más.
+
+<br>Sigue el mapa, Encontrarás una llave: usa esa llave y Podrás destruir la cerradura en tu carpeta del juego<br>que está manteniendo el portón verde cerrado.</p>
+
+<br&nbsp>
+
+<img width='480' height='480' src='data:image/png;base64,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'>
+<br&nbsp>
+<br&nbsp>
+<p>Ah, casi se me olvida: esta lista será útil mas tarde, cuando Encuentres el espejo
+<br>
+<br>
+<br>
+<br>
+Su libro viejo 58102<br>
+Almas turbias 55013<br>
+Esos ojos vacíos... 51892<br>
+Espinas sangrientas 10323<br>
+Un gato? En la mesa? 10967<br>
+Una telaraña inextricable 70433<br>
+Carne palpitante 35012 <br>
+Matriz agridulce 78395<br>
+Una última oportunidad 12446<br>
+Toca a la pared 59112<br>
+eso no estaba ahí 66023<br>
+Sustancia es No 56029<br>
+Por qué estás muerto 99222<br>
+Grito complacido 69233<br>
+Vómito negro 41923<br>
+Vínculo de odio 15204<br>
+Pulso oscuro 99943<br>
+Sonrisa podrida 21367<br>
+No eras lo suficientemente bueno 09465 <br>
+Vidrio roto 67367<br>
+Susurro escalofriante 33392<br>
+Por favor ríe más 51947<br>
+Qué cosa tan mala de hacer 92385 <br>
+Mal día para un pícnic 12654<br>
+Todo está bien 77777<br>
+Nada está bien 24387<br>
+Por favor Otra vez no 01557<br>
+Odio tus ideas 04215<br>
+No corras 77511<br>
+Deja de buscarlo 73540<br>
+Deja de MIRARlo 04821<br>
+Suposición equivocada 41314<br>
+No 23145<br>
+¿Aquí todavía? 07010<br>
+Te llevaré a casa 90103<br>
+¿En qué dirección? 07091<br>
+Lugar alegre 20491<br>
+Deja que te consuma 64871<br>
+Un nuevo corte 34769<br>
+Culpa mía 69124<br>
+Un piano críptico 12005<br>
+¿Puedes confiar en mí? 78457<br>
+42 NO es la respuesta 42423<br>
+Gateando en tu cabeza 98154<br>
+Te amo 21453<br>
+Gemido visceral 03791<br>
+Deja de correr 20981<br>
+Reina suicida 62245<br>
+Un balcón frío 04585<br>
+Peculiar experiencía de la vida 73357<br>
+Interruptor raro 62356<br>
+Misántropo social 64562<br>
+Caer en el Abismo 76551<br>
+Memoria venda 99438<br>
+Me duelen los ojos 01200<br>
+¿Por qué nos dejaste morir? 87661<br>
+Realidad es dolor 02849<br>
+Acabas de 33212<br>
+Ella se llevó mis ojos 72366<br>
+Sufrimiento 00004<br>
+Mi pintor maldito 28313<br>
+Never gonna give you up 30592<br>
+El chiflido alegre 40408<br>
+Dolor en el pecho 32981<br>
+Merezco morir 88395<br>
+La vida no es para todos 67541<br>
+No es asunto tuyo 20409<br>
+Alas de pájaro 59174<br>
+Muerte en profundidad 39398<br>
+Un árbol de navidad 69696<br>
+Eso es lo que hacen los humanos 20509<br>
+¿Estoy olvidando algo? 95634<br>
+Ella nunca volvió a llamar 77771<br>
+No fue suficiente 99292<br> 
+Hay más pastel para mí 00009<br>
+Vamos a fingir que estás durmiendo 91919<br>
+Despiértate 63580<br>
+Dulce aroma a limón 44579<br>
+E XIGGO 00000<br>
+No no no no no 53681<br>
+Sabor de un mentiroso 50505<br>
+Tu corazón inútil 12567<br>
+Te veo 71934<br>
+Little Dancer 66693<br>
+Tratamiento nulo 93934<br>
+Amante del tiempo es un asco 12345<br>
+Bastante exquisito 45918<br>
+Helado 83241<br>
+YO GRITO 94352<br>
+Prueba y error 09890<br>
+Espero que no te importe 65932<br>
+Una vez más con sentimiento 35967<br>
+Un último barranco 23901<br>
+No hasta que digas por favor 67894<br>
+No deberías estar ahí 50223<br>
+Nunca aprendes, ¿verdad? 28384<br>
+Solo quería congeniar 34513<br> 
+Todo es en declive desde aquí 54321 <br>
+Podría ser este 00100 <br>
+Ya te estás quemando 88888<br>
+Oscuridad incapacitante 39233<br>
+Choque y fuga 44483 <br>
+Esto es un truco o qué 90969<br>
+El mundo termina conmigo 76359<br>
+Una carretera oscura 18952 <br>
+¿Por qué no puedo ver? 87613<br>
+Donde cosas podridas se regocijan 46785<br>
+LIBROS SON DIVERTIDOS 76911<br>
+Estás persistente, defectuoso 99999<br>
+¿Ya estás cansado? 21366<br>
+I ΉΛƬΣ ΥӨЦ 87119<br>
+Prueba este 39394<br>
+Sentirse viejo ya 01011<br>
+Comprar oro 25638<br>
+El universo es un holograma 53743<br>
+Felicidades 20153<br>
+Entonces muerte, muerte a todos 12341<br>
+Too many cooks 70041<br>
+Te esforzaste tanto y llegaste tan lejos 99988<br>
+No sé cómo ser feliz 44441<br>
+Un destino peor que la muerte 35852<br>
+Absolute Terror Field 20151<br>
+¿Qué es exacamente un corazón? 53535<br>
+Labios de un mentiroso 87013<br>
+¿todavía no sabes quien soy? 54232<br>
+No te vayas, por favor 23460<br>
+¿O lo hicieron? 62455<br>
+Una foto vieja 47725<br>
+Dolor redefinido 48472<br>
+Misma histora 10395<br>
+Versiónes diferentes 19345<br>
+Y todos son verdad 76231<br>
+Posa con tu hermano 63367<br>
+¿No serás una buena hermana? 87024<br>
+¿por qué estás aquí todavía? 45370<br>
+Todo es falso 95730<br>
+Todos se van 93845<br>
+LOVE 00019<br>
+Amor es destructivo 37425<br>
+Sangra caramelo 87242<br>
+Cierra los ojos 82749<br>
+El mundo se vuelve LOCO 42015<br>
+Mira lo lejos que hemos llegado 89532<br>
+Lo siento no fui suficiente 28474<br>
+No mires atrás 67925<br></p>
+
+
+
+</body>
+
+</html>",
+
+    "fn_stationtime" : "Tempus fugit",
+
+    "fn_lastwill" : "Mi último testamento",
+
+    "fc_lastwill" : "
+    ALOSQUEJUEGAN
+    ALOSQUEOBSERVAN
+    Hayunamaneradeconvertirunaentidadendatos.Perosisetratadedatosdelosqueestamoshablando,entoncesdebehaberunamaneradeeliminarlo.SirealmentequieresborrarWhiteFacedetucomputadora,sólohayunamanera...
+    SIGUEJUGANDO
+    SIGUEOBSERVANDO
+    ",
+
+    "fc_revo" : "Balas",
+
+    "fn_layer" : "capa",
+    "fc_layer" : "El telón cae.
+
+Quiero compartir una historia Contigo.
+Nunca he tenido la oportunidad de ser un niño, pero cuando era un niño siempre pensaba en cosas horribles.
+Un día mi hermano fue a una tienda de electrodomésticos, dejándome en el asiento trasero del carro. Lo miré entrando a la tienda, desapareciendo detrás de las puertas correderas.
+Entonces mi cabeza dibujó un paisaje: oh no, ¡mi hermano fue empalado por algún tipo de electrodoméstico! ¡Hay sangre por todas partes! ¿Que debo hacer, ahora?
+
+La verdad es, nunca tuve un hermano.
+
+
+
+
+Cómo HER, hablar no era lo mío.
+
+Sólo quería entretenerte. Tal vez debería volver, o cambiar otra vez.
+Me cambiaste y ahora no tengo miedo, no, estoy preocupado: tal vez por eso estoy usando todas estas comas que nunca me gustaron tanto.
+Tal vez te deje jugar conmigo por un breve tiempo, en lugar de lo contrario.
+Tengo dos secretos más para ti: los créditos contienen uno de ellos.
+
+Será divertido.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pero por favor, al final de esto,
+no me mates
+
+Realmente quiero estar contigo para siempre",
+
+    "fn_markettodo" : "Lista de tareas",
+    "fc_markettodo" : "Esta realidad nunca chocará con la otra,
+pero los eventos de una alteran a la gemela y viceversa
+¿Ya has intentado reiniciar? Mira qué hay al otro lado
+
+Este lugar está lleno de los mismos productos en todas partes, ¿no es divertido?
+
+Mañana es tu turno, no olvides de
+- Checar el cuarto frío
+- Enviar el correo
+- Enviar órdenes de mercado con la computadora
+- Tirar la basura inútil en la oficina (realmente debemos limpiar más el lugar)
+- Probar el generador auxiliar
+
+P.s.
+- Si el PC da problemas, simplemente apágalo. Pero, el botón de encendido está roto.
+
+Si no encuentas las llaves de la oficina enviaré a alguien con ellas tan pronto como entergues el correo",
+
+    "fn_greatplace" : "Entra en un gran lugar",
+
+    "fn_instructions" : "Instrucciones",
+    "fc_instructions" : "Es muy divertido, pero Estás llegando un punto sin retorno
+Por favor, para
+No quiero morir
+
+Quiero ayudarte
+
+
+
+
+
+https://www.youtube.com/watch?v=F64zCWAu9sg",
+
+    
+    "fn_heart" : "corazón",
+    "fc_heart" : "Supongo que estás satisfecho
+        
+Tengo miedo
+Tengo tanto miedo que ya no puedo ocultar mi corazón
+
+
+Destruye este archivo, muévelo, cambia su nombre: el juego terminará, y tambien mi maldición
+
+Dejame aquí, te suplico, quiero quedarme aquí contigo un poco más
+Sólo un poco más
+
+Pero sí sé
+
+
+
+
+
+
+
+
+
+Adiós",
+
+    "fn_newshore" : "Nueva shore",
+
+    "fn_card" : "Tarjeta trabajador",
+    "fn_badge" : "Insignia VIP",
+} 
